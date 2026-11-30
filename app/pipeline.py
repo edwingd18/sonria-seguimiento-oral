@@ -23,7 +23,7 @@ IOU_NMS = 0.50           # supresión no máxima
 CRECIMIENTO_ALERTA = 0.25  # +25 % de área de riesgo respecto a la visita anterior -> ROJO
 DELTA_AREA_MIN = 0.5       # ...y al menos +0.5 puntos porcentuales (evita ruido de encuadre)
 
-UMBRAL_NITIDEZ = 20.0    # varianza del Laplaciano; en el notebook se calibra con el percentil 5 del dataset
+UMBRAL_NITIDEZ = 25.1    # varianza del Laplaciano: percentil 5 del dataset (calibrado en el notebook)
 BRILLO_MIN, BRILLO_MAX, LADO_MIN = 40, 215, 320
 
 # Clase del modelo -> (severidad, nombre para el odontólogo)
