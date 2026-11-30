@@ -14,7 +14,8 @@ python3.12 -m venv .venv
 ```
 
 Se abre en http://localhost:8501. PIN del odontólogo para la demo: `1234` (variable `ODONTO_PIN`).
-Para cargar 5 fotos de ejemplo en la bandeja: `.venv/bin/python app/cargar_demo.py`.
+Fotos de ejemplo: copia fotos **originales** (sin cajas dibujadas) del dataset en `app/ejemplos/` y usa el botón
+«Cargar fotos de ejemplo» de la bandeja vacía, o `.venv/bin/python app/cargar_demo.py`.
 
 ## Archivos
 
