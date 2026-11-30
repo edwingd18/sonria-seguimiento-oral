@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.claude/
+.DS_Store
+*.zip
+app/datos/
+entregables/dental_yolov8_best.onnx
+Proyecto_Final_Vision_Computacional_Rubrica_*.pdf
+.streamlit/secrets.toml

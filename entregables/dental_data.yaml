@@ -1,0 +1,10 @@
+path: /content/proyecto_dental
+train: /content/proyecto_dental/dataset_sin_fuga/train/images
+val: /content/proyecto_dental/dataset_sin_fuga/val/images
+names:
+  0: calculus
+  1: cancer
+  2: caries
+  3: gingivitis
+  4: ulcer
+test: /content/proyecto_dental/dataset_sin_fuga/test/images

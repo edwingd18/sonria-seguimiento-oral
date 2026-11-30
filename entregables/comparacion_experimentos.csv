@@ -1,0 +1,4 @@
+experimento,parámetros (M),mejor época,precisión (val),recall (val),mAP50 (val),mAP50-95 (val),latencia (ms/img),tiempo entren. (min)
+E1_yolov8n_preentrenado,3.14,46,0.534,0.581,0.564,0.267,12.0,83.6
+E2_yolov8s_preentrenado,11.14,46,0.566,0.603,0.576,0.271,16.0,92.5
+E3_yolov8n_desde_cero,3.01,49,0.509,0.541,0.513,0.231,11.5,85.3
