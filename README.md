@@ -3,7 +3,7 @@
 Proyecto final de **Visión Computacional con Deep Learning** (UAO · 2026-2).
 Integrantes: Juan Camilo Henao Espinosa · Edwin Andrés Guerrero Diaz
 
-##Demo
+## Demo
  [![Demo de SonrIA](https://img.youtube.com/vi/sbRgd3dT4cY/0.jpg)](https://youtu.be/sbRgd3dT4cY)
 
 
